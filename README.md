@@ -1,9 +1,9 @@
 # pi-music-server
-raspberry-pi-based music server with <big> library capacity and custom housing. for listening anywhere. but for this repo specifically, it's more for listening in my kitchen.
+raspberry-pi-based music server with <big> library capacity and custom housing. for listening anywhere. but for this repo specifically, it's more for listening in my kitchen. \n
 
-## Information: 
-Operating System: Ubuntu Server
-List of Hardware: 
+## Information: \n
+Operating System: Ubuntu Server \n
+List of Hardware: \n
   - Raspberry Pi
   - e-ink screen
   - e-ink screen driver
@@ -15,10 +15,10 @@ List of Hardware:
   - output which connects to stereo and speakers
   - Housing (TBD=to be designed)
   - Ethernet setup, eventually
-Firmware and Software:
+Firmware and Software: \n
   - Plex running music
   - program which runs on device startup and fetches relevant plex data, handles button inputs, handles music library browsing, sends commands to plex about which music to play
   - Possibly Nicotine+ for file-sharing and file acquisition?
   - maybe some sort of music library manager
-
+\n
 File Structure: ~/Music/<AlbumName>/
