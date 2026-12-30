@@ -16,10 +16,11 @@ List of Hardware:
   - output which connects to stereo and speakers
   - Housing (TBD=to be designed)
   - Ethernet setup, eventually
+
 Firmware and Software:
   - Plex running music
   - program which runs on device startup and fetches relevant plex data, handles button inputs, handles music library browsing, sends commands to plex about which music to play
   - Possibly Nicotine+ for file-sharing and file acquisition?
   - maybe some sort of music library manager
-\n
+
 File Structure: ~/Music/<AlbumName>/
