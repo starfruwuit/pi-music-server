@@ -19,7 +19,11 @@ List of Hardware:
 
 Firmware and Software:
   - Plex running music
-  - program which runs on device startup and fetches relevant plex data, handles button inputs, handles music library browsing, sends commands to plex about which music to play
+  - display management program (runs on device startup):
+      - fetches relevant plex data & sends commands to plex about which music to play
+      - handles button inputs
+      - handles music library browsing
+      - manages display
   - Possibly Nicotine+ for file-sharing and file acquisition?
   - maybe some sort of music library manager
 
