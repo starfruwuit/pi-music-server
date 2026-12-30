@@ -23,4 +23,4 @@ Firmware and Software:
   - Possibly Nicotine+ for file-sharing and file acquisition?
   - maybe some sort of music library manager
 
-File Structure: ~/Music/<AlbumName>/
+File Structure: ~/Music/AlbumName/
